@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+build/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.env
+crash.log
